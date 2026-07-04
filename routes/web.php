@@ -16,6 +16,7 @@
 use Laravel\Lumen\Routing\Router;
 
 $router->post('/login', 'LoginController@login');
+$router->post('/definir-senha', 'DefinirSenhaController@definir');
 
 $router->group(['middleware' => 'auth'], function () use ($router) {
     $router->get('/cursos', 'CursosController@index');
